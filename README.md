@@ -1,4 +1,5 @@
 ---
+**Live Assistant Demo:** https://zema-amharic-app-assistant-hrcr9qsgjvoehwfmghwrnm.streamlit.app/
 title: Zema Amharic Q&A Assistant
 emoji: 💬
 colorFrom: green
