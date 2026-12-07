@@ -1,0 +1,6 @@
+adaption>=0.7.0
+huggingface_hub>=1.0.0
+pandas>=2.2.0
+pyarrow>=19.0.0
+scikit-learn>=1.6.0
+streamlit>=1.44.0

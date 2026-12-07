@@ -1,0 +1,41 @@
+{
+  "seed_file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\amharic-qa-assistant\\data\\seed_train_for_adaption.jsonl",
+  "estimate_only": true,
+  "adaptive_data": {},
+  "invent_a_dataset": {
+    "estimate": {
+      "estimate": true,
+      "id": null,
+      "name": "Zema Amharic Practical Q&A (Estimate)",
+      "training_type": "instruction_dataset",
+      "domains": [
+        "language",
+        "medical",
+        "agriculture",
+        "governance",
+        "personal_finance",
+        "academic_education",
+        "technology"
+      ],
+      "subdomains": [
+        "language.specific_language",
+        "medical.general_health_wellness",
+        "medical.preventive_care",
+        "agriculture.crop_farming",
+        "governance.civic_affairs",
+        "personal_finance.personal_finance",
+        "academic_education.study_skills",
+        "technology.digital_privacy"
+      ],
+      "rows": 200,
+      "status": null,
+      "created_at": null,
+      "estimated_credits": 20.0,
+      "available_credits": 1000.0,
+      "dataset_description": null,
+      "constraints": null,
+      "constraints_status": null
+    }
+  },
+  "autoscientist": null
+}

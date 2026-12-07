@@ -1,0 +1,348 @@
+{
+  "before": {
+    "label": "Before (Seed)",
+    "row_count": 1500,
+    "valid_pair_rate": 1.0,
+    "context_leak_rate": 0.1673,
+    "exact_duplicate_rate": 0.0,
+    "near_duplicate_prompt_rate": 0.95,
+    "completion_mean_chars": 32.63,
+    "completion_median_chars": 31.0,
+    "completion_mean_words": 6.78,
+    "explanatory_answer_rate_ge8w": 0.2553,
+    "short_stub_rate_le3w": 0.0,
+    "ethiopic_script_purity_rate": 0.998,
+    "completion_vocab_size": 2648,
+    "completion_ttr": 0.2604,
+    "completion_unigram_entropy_bits": 7.166
+  },
+  "after": {
+    "label": "After (Adaption)",
+    "row_count": 1795,
+    "valid_pair_rate": 1.0,
+    "context_leak_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "near_duplicate_prompt_rate": 0.032,
+    "completion_mean_chars": 1233.34,
+    "completion_median_chars": 1101.0,
+    "completion_mean_words": 231.55,
+    "explanatory_answer_rate_ge8w": 1.0,
+    "short_stub_rate_le3w": 0.0,
+    "ethiopic_script_purity_rate": 0.9994,
+    "completion_vocab_size": 70917,
+    "completion_ttr": 0.1706,
+    "completion_unigram_entropy_bits": 13.1
+  },
+  "holdout_before": {
+    "holdout_count": 200,
+    "mean_top1_question_similarity": 0.2902,
+    "coverage_at_sim_0_25": 0.595,
+    "mean_retrieved_answer_words": 7.22,
+    "mean_gold_token_overlap": 0.3303
+  },
+  "holdout_after": {
+    "holdout_count": 200,
+    "mean_top1_question_similarity": 0.4813,
+    "coverage_at_sim_0_25": 0.905,
+    "mean_retrieved_answer_words": 210.42,
+    "mean_gold_token_overlap": 0.3238
+  },
+  "adaption_report": {
+    "adaptive_data": {
+      "uploaded_dataset_id": "4077382f-6c5f-46a7-83fa-eb434afa59db",
+      "adapted_dataset_id": "18034302-f764-46e8-8517-b84b57a985e1",
+      "dataset": {
+        "dataset_id": "18034302-f764-46e8-8517-b84b57a985e1",
+        "kind": "uploaded",
+        "source_dataset_id": null,
+        "name": "amharic_reading_comprehension",
+        "status": "succeeded",
+        "created_at": "2026-12-07T06:05:03.468000Z",
+        "created_by_user_id": "61c92bb2-bbf7-48e0-8775-a2e7361fffd0",
+        "updated_at": "2026-12-07T06:28:33.168000Z",
+        "row_count": 1500,
+        "configured_column_mapping": {
+          "prompt": "prompt",
+          "completion": "completion",
+          "chat": null,
+          "context": [],
+          "image": null
+        },
+        "evaluation_summary": {
+          "grade_before": "C",
+          "grade_after": "C",
+          "score_before": 6.0,
+          "score_after": 5.5,
+          "improvement_percent": -8.3
+        },
+        "run_id": "dataset-18034302-f764-46e8-8517-b84b57a985e1-1796623503565",
+        "progress": {
+          "percent": null,
+          "processed_rows": 1500,
+          "total_rows": 1500
+        },
+        "error_data": null,
+        "image_column_formats": null
+      },
+      "evaluation_summary": {
+        "grade_before": "C",
+        "grade_after": "C",
+        "score_before": 6.0,
+        "score_after": 5.5,
+        "improvement_percent": -8.3
+      },
+      "evaluation_detail": {
+        "dataset_id": "18034302-f764-46e8-8517-b84b57a985e1",
+        "status": "succeeded",
+        "quality": {
+          "grade_before": "C",
+          "grade_after": "C",
+          "score_before": 6.0,
+          "score_after": 5.5,
+          "percentile_after": 7.2,
+          "improvement_percent": -8.3
+        },
+        "raw_results": {
+          "gains": {
+            "overall_percentage_gain": -4.66,
+            "message_quality_absolute_gain": -1.03,
+            "message_quality_percentage_gain": -15,
+            "completion_quality_absolute_gain": 0.49,
+            "completion_quality_percentage_gain": 10.4
+          },
+          "columns": {
+            "enhanced_prompt": "rephrased_prompt",
+            "original_prompt": "original_prompt",
+            "enhanced_completion": "final_completion",
+            "original_completion": "original_completion"
+          },
+          "metrics": {
+            "timings": {
+              "data_loading": 0.6752486228942871,
+              "enhanced_quality": 2.485106706619263,
+              "original_quality": 2.363785743713379
+            },
+            "timestamp": "2026-12-07T06:20:09.807783+00:00",
+            "row_counts": {
+              "input": 100
+            },
+            "eval_status": "completed",
+            "config_source": "s3://proteus-prod-datasets/output/dataset-18034302-f764-46e8-8517-b84b57a985e1-1796623503565.lance",
+            "reference_lance_path": "s3://proteus-prod-datasets/reference-datasets/numi_dataset_diagnosis.lance",
+            "quality_percentile_after": {
+              "quality_grade": "C",
+              "quality_score": 5.5,
+              "percentile_score": 7.2,
+              "message_quality_percentile": 12.2,
+              "dataset_avg_message_quality": 5.82,
+              "completion_quality_percentile": 2.2,
+              "dataset_avg_completion_quality": 5.22,
+              "reference_mean_message_quality": 8.36,
+              "reference_mean_completion_quality": 9.38
+            },
+            "quality_percentile_before": {
+              "quality_grade": "C",
+              "quality_score": 5.8,
+              "percentile_score": 7.9,
+              "message_quality_percentile": 14.1,
+              "dataset_avg_message_quality": 6.85,
+              "completion_quality_percentile": 1.6,
+              "dataset_avg_completion_quality": 4.73,
+              "reference_mean_message_quality": 8.36,
+              "reference_mean_completion_quality": 9.38
+            }
+          },
+          "summary": {
+            "message_quality": {
+              "after": 5.82,
+              "before": 6.85,
+              "gains_percentage": -15,
+              "percentile_after": 12.2,
+              "percentile_before": 14.1
+            },
+            "completion_quality": {
+              "after": 5.22,
+              "before": 4.73,
+              "gains_percentage": 10.4,
+              "percentile_after": 2.2,
+              "percentile_before": 1.6
+            }
+          },
+          "input_path": "s3://proteus-prod-datasets/output/dataset-18034302-f764-46e8-8517-b84b57a985e1-1796623503565.lance",
+          "eval_status": "completed",
+          "quality_after": {
+            "max_message_quality": 8,
+            "min_message_quality": 4,
+            "std_message_quality": 0.67,
+            "max_completion_quality": 10,
+            "median_message_quality": 6,
+            "min_completion_quality": 1,
+            "std_completion_quality": 3.2,
+            "average_message_quality": 5.82,
+            "median_completion_quality": 4,
+            "average_completion_quality": 5.22
+          },
+          "quality_before": {
+            "max_message_quality": 9,
+            "min_message_quality": 5,
+            "std_message_quality": 0.83,
+            "max_completion_quality": 9,
+            "median_message_quality": 7,
+            "min_completion_quality": 2,
+            "std_completion_quality": 1.32,
+            "average_message_quality": 6.85,
+            "median_completion_quality": 5,
+            "average_completion_quality": 4.73
+          }
+        }
+      }
+    },
+    "invent_a_dataset": {
+      "dataset_id": "05c77dd6-ce78-4201-9511-4390ee3b11af",
+      "dataset": {
+        "dataset_id": "05c77dd6-ce78-4201-9511-4390ee3b11af",
+        "kind": "invented",
+        "source_dataset_id": null,
+        "name": "Zema Amharic Practical Q&A",
+        "status": "succeeded",
+        "created_at": "2026-12-07T06:05:08.228000Z",
+        "created_by_user_id": "61c92bb2-bbf7-48e0-8775-a2e7361fffd0",
+        "updated_at": "2026-12-07T06:49:00.260000Z",
+        "row_count": 300,
+        "configured_column_mapping": {
+          "prompt": "invented_prompt",
+          "completion": "invent_completion",
+          "chat": null,
+          "context": [],
+          "image": null
+        },
+        "evaluation_summary": {
+          "grade_before": "B",
+          "grade_after": "B",
+          "score_before": 8.0,
+          "score_after": 7.6,
+          "improvement_percent": -5.0
+        },
+        "run_id": "invent-05c77dd6-ce78-4201-9511-4390ee3b11af",
+        "progress": {
+          "percent": null,
+          "processed_rows": 300,
+          "total_rows": 300
+        },
+        "error_data": null,
+        "image_column_formats": null
+      },
+      "evaluation_summary": {
+        "grade_before": "B",
+        "grade_after": "B",
+        "score_before": 8.0,
+        "score_after": 7.6,
+        "improvement_percent": -5.0
+      },
+      "evaluation_detail": {
+        "dataset_id": "05c77dd6-ce78-4201-9511-4390ee3b11af",
+        "status": "succeeded",
+        "quality": {
+          "grade_before": "B",
+          "grade_after": "B",
+          "score_before": 8.0,
+          "score_after": 7.6,
+          "percentile_after": 11.8,
+          "improvement_percent": -5.0
+        },
+        "raw_results": {
+          "gains": {},
+          "columns": {
+            "enhanced_prompt": "invented_prompt",
+            "original_prompt": "prompt",
+            "enhanced_completion": "invent_completion",
+            "original_completion": "completion"
+          },
+          "metrics": {
+            "timings": {
+              "diversity": 0.001948833465576172,
+              "data_loading": 0.3589713573455811,
+              "enhanced_quality": 2.35292911529541
+            },
+            "diversity": {
+              "tau": 0.1,
+              "dcscore": 75.2312623298528,
+              "num_samples": 100,
+              "dcscore_normalized": 0.752312623298528
+            },
+            "timestamp": "2026-12-07T06:48:22.429182+00:00",
+            "row_counts": {
+              "input": 100
+            },
+            "eval_status": "completed",
+            "config_source": "s3://proteus-prod-datasets/output/invent-05c77dd6-ce78-4201-9511-4390ee3b11af.lance",
+            "reference_lance_path": "s3://proteus-prod-datasets/reference-datasets/numi_dataset_diagnosis.lance",
+            "quality_percentile_after": {
+              "quality_grade": "B",
+              "quality_score": 7.6,
+              "percentile_score": 11.8,
+              "message_quality_percentile": 14.1,
+              "dataset_avg_message_quality": 6.81,
+              "completion_quality_percentile": 9.4,
+              "dataset_avg_completion_quality": 8.4,
+              "reference_mean_message_quality": 8.36,
+              "reference_mean_completion_quality": 9.38
+            },
+            "quality_percentile_before": {}
+          },
+          "summary": {
+            "message_quality": {
+              "after": 6.81,
+              "before": 0,
+              "gains_percentage": 0,
+              "percentile_after": 14.1,
+              "percentile_before": 0
+            },
+            "completion_quality": {
+              "after": 8.4,
+              "before": 0,
+              "gains_percentage": 0,
+              "percentile_after": 9.4,
+              "percentile_before": 0
+            }
+          },
+          "input_path": "s3://proteus-prod-datasets/output/invent-05c77dd6-ce78-4201-9511-4390ee3b11af.lance",
+          "eval_status": "completed",
+          "quality_after": {
+            "max_message_quality": 8,
+            "min_message_quality": 5,
+            "std_message_quality": 0.83,
+            "max_completion_quality": 10,
+            "median_message_quality": 7,
+            "min_completion_quality": 2,
+            "std_completion_quality": 1.1,
+            "average_message_quality": 6.81,
+            "median_completion_quality": 9,
+            "average_completion_quality": 8.4
+          },
+          "quality_before": {}
+        }
+      }
+    },
+    "invent_a_dataset_v2": {
+      "dataset_id": "b55fdc96-e121-4217-89ce-7da66995c9c7",
+      "dataset": {
+        "dataset_id": "b55fdc96-e121-4217-89ce-7da66995c9c7",
+        "kind": "invented",
+        "source_dataset_id": null,
+        "name": "Zema Practical Amharic Q&A v2",
+        "status": "running",
+        "created_at": "2026-12-07T06:36:43.067000Z",
+        "created_by_user_id": "61c92bb2-bbf7-48e0-8775-a2e7361fffd0",
+        "updated_at": "2026-12-07T06:36:46.216000Z",
+        "row_count": null,
+        "configured_column_mapping": null,
+        "evaluation_summary": null,
+        "run_id": null,
+        "progress": null,
+        "error_data": null,
+        "image_column_formats": null
+      }
+    }
+  }
+}

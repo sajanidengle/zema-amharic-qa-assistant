@@ -1,0 +1,20 @@
+{
+  "source_repo": "Henok/amharic-qa",
+  "license": "MIT",
+  "discovered_files": [
+    "dev.json",
+    "test.json",
+    "train.json"
+  ],
+  "raw_train_columns": [
+    "inputs",
+    "targets"
+  ],
+  "seed_train_rows": 1500,
+  "eval_holdout_rows": 200,
+  "outputs": {
+    "seed_train": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\amharic-qa-assistant\\data\\seed_train.jsonl",
+    "seed_train_for_adaption": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\amharic-qa-assistant\\data\\seed_train_for_adaption.jsonl",
+    "eval_holdout": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\amharic-qa-assistant\\data\\eval_holdout.jsonl"
+  }
+}
